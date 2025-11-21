@@ -1,0 +1,24 @@
+{
+  "collectionName": "components_component_ofertas_especiales_productos",
+  "info": {
+    "displayName": "Oferta Especial Productos",
+    "icon": "crown"
+  },
+  "options": {},
+  "attributes": {
+    "title": {
+      "type": "string",
+      "required": true
+    },
+    "description": {
+      "type": "text"
+    },
+    "price_or_gift": {
+      "type": "string"
+    },
+    "badge": {
+      "type": "string"
+    }
+  },
+  "config": {}
+}

@@ -18,6 +18,12 @@
     },
     "subtitle": {
       "type": "string"
+    },
+    "badge": {
+      "type": "string"
+    },
+    "badge_color": {
+      "type": "string"
     }
   },
   "config": {}

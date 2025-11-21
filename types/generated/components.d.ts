@@ -23,6 +23,8 @@ export interface ComponentOfertasEspecialesPortada
     icon: 'crown';
   };
   attributes: {
+    badge: Schema.Attribute.String;
+    badge_color: Schema.Attribute.String;
     description: Schema.Attribute.Text;
     price_from: Schema.Attribute.String;
     subtitle: Schema.Attribute.String;
